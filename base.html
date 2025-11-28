@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Parking Dashboard</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-3">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="{{ url_for('index') }}">Smart Parking</a>
+        <div class="d-flex">
+          <a class="btn btn-light me-2" href="{{ url_for('export_csv') }}">Export CSV</a>
+          <form action="{{ url_for('reset_revenue') }}" method="post" onsubmit="return confirm('Clear daily revenue?');">
+            <button class="btn btn-outline-light" type="submit">Reset Revenue</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for cat, msg in messages %}
+            <div class="alert alert-{{ 'danger' if cat == 'danger' else ( 'warning' if cat=='warning' else ( 'success' if cat=='success' else 'info')) }}" role="alert">
+              {{ msg }}
+            </div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
