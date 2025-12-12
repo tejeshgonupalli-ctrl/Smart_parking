@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "slots": {
     "1": {
@@ -223,4 +224,180 @@
       "fee": 1200.0
     }
   ]
+=======
+{
+  "slots": {
+    "1": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "2": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "3": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0001",
+        "vtype": "car",
+        "vip": false,
+        "entry_time": "2025-11-27T21:40:55.670290"
+      }
+    },
+    "4": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0002",
+        "vtype": "bike",
+        "vip": false,
+        "entry_time": "2025-11-27T18:46:44.289426"
+      }
+    },
+    "5": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "6": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0003",
+        "vtype": "ev",
+        "vip": false,
+        "entry_time": "2025-11-27T18:46:56.836260"
+      }
+    },
+    "7": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0004",
+        "vtype": "heavy",
+        "vip": false,
+        "entry_time": "2025-11-27T18:47:07.708201"
+      }
+    },
+    "8": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "9": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "10": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "11": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "12": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "13": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "14": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "15": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "16": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "17": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "18": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "19": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "20": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "21": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "22": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "23": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "24": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "25": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "26": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "27": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "28": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "29": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "30": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    }
+  },
+  "daily_revenue": []
+>>>>>>> a86b85e0081dbfad3e64113554f042e32202f899
 }
