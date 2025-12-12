@@ -1,0 +1,226 @@
+{
+  "slots": {
+    "1": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "2": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "3": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0001",
+        "vtype": "bike",
+        "vip": false,
+        "entry_time": "2025-11-30T17:25:47.048053"
+      }
+    },
+    "4": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0002",
+        "vtype": "car",
+        "vip": false,
+        "entry_time": "2025-11-30T17:25:59.331821"
+      }
+    },
+    "5": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "6": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0003",
+        "vtype": "ev",
+        "vip": false,
+        "entry_time": "2025-11-30T17:26:11.415776"
+      }
+    },
+    "7": {
+      "occupied": true,
+      "reserved_for_vip": false,
+      "vehicle": {
+        "reg_no": "Ap 26 BB 0004",
+        "vtype": "heavy",
+        "vip": false,
+        "entry_time": "2025-11-30T17:26:21.520150"
+      }
+    },
+    "8": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "9": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "10": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "11": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "12": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "13": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "14": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "15": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "16": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "17": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "18": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "19": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "20": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "21": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "22": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "23": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "24": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "25": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "26": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "27": {
+      "occupied": false,
+      "reserved_for_vip": false,
+      "vehicle": null
+    },
+    "28": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "29": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    },
+    "30": {
+      "occupied": false,
+      "reserved_for_vip": true,
+      "vehicle": null
+    }
+  },
+  "daily_revenue": [
+    {
+      "reg_no": "Ap 26 BB 0001",
+      "vtype": "car",
+      "vip": false,
+      "slot_id": 3,
+      "entry_time": "2025-11-27T21:40:55.670290",
+      "exit_time": "2025-11-28T17:32:48.646457",
+      "parked_minutes": 1200,
+      "fee": 500.0
+    },
+    {
+      "reg_no": "Ap 26 BB 0003",
+      "vtype": "ev",
+      "vip": false,
+      "slot_id": 6,
+      "entry_time": "2025-11-27T18:46:56.836260",
+      "exit_time": "2025-11-28T17:33:15.411443",
+      "parked_minutes": 1380,
+      "fee": 632.5
+    },
+    {
+      "reg_no": "Ap 26 BB 0002",
+      "vtype": "bike",
+      "vip": false,
+      "slot_id": 4,
+      "entry_time": "2025-11-27T18:46:44.289426",
+      "exit_time": "2025-11-28T17:33:31.063972",
+      "parked_minutes": 1380,
+      "fee": 287.5
+    },
+    {
+      "reg_no": "Ap 26 BB 0004",
+      "vtype": "heavy",
+      "vip": false,
+      "slot_id": 7,
+      "entry_time": "2025-11-27T18:47:07.708201",
+      "exit_time": "2025-11-28T17:33:40.726724",
+      "parked_minutes": 1380,
+      "fee": 862.5
+    },
+    {
+      "reg_no": "Ap 26 BB 0001",
+      "vtype": "car",
+      "vip": false,
+      "slot_id": 3,
+      "entry_time": "2025-11-28T17:35:30.473514",
+      "exit_time": "2025-11-30T17:25:01.911985",
+      "parked_minutes": 2880,
+      "fee": 1200.0
+    }
+  ]
+}

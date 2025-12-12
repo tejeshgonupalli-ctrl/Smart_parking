@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3">
+  <!-- Left: forms -->
+  <div class="col-lg-4">
+    <div class="card mb-3">
+      <div class="card-header">Vehicle Entry</div>
+      <div class="card-body">
+        <form action="{{ url_for('entry') }}" method="post">
+          <div class="mb-2">
+            <label class="form-label">Registration No</label>
+            <input class="form-control" name="reg_no" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Vehicle Type</label>
+            <select class="form-select" name="vtype">
+              <option value="car">Car</option>
+              <option value="bike">Bike</option>
+              <option value="ev">EV</option>
+              <option value="heavy">Heavy</option>
+            </select>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="vip" name="vip">
+            <label class="form-check-label" for="vip">VIP</label>
+          </div>
+          <button class="btn btn-primary" type="submit">Enter Vehicle</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Vehicle Exit</div>
+      <div class="card-body">
+        <form action="{{ url_for('exit_vehicle') }}" method="post">
+          <div class="mb-2">
+            <label class="form-label">Registration No</label>
+            <input class="form-control" name="reg_no_exit" required>
+          </div>
+          <button class="btn btn-warning" type="submit">Exit Vehicle</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: status & table -->
+  <div class="col-lg-8">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card text-white bg-success mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Free</h5>
+            <p class="card-text display-6">{{ status.free }}</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white bg-warning mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Occupied</h5>
+            <p class="card-text display-6">{{ status.occupied }}</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white bg-info mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Total Slots</h5>
+            <p class="card-text display-6">{{ status.total_slots }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3">
+      <div class="card-header">Active Parked Vehicles</div>
+      <div class="card-body table-responsive">
+        <table class="table table-striped">
+          <thead>
+            <tr>
+              <th>Slot</th><th>Reg No</th><th>Type</th><th>VIP</th><th>Entry Time</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for a in active %}
+            <tr>
+              <td>{{ a.slot_id }}</td>
+              <td>{{ a.reg_no }}</td>
+              <td>{{ a.vtype }}</td>
+              <td>{{ 'Yes' if a.vip else 'No' }}</td>
+              <td>{{ a.entry_time }}</td>
+              <td>
+                <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('toggle_vip', sid=a.slot_id) }}">Toggle VIP</a>
+              </td>
+            </tr>
+            {% else %}
+            <tr><td colspan="6" class="text-center">No vehicles currently parked</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Daily Summary</div>
+      <div class="card-body">
+        <p><strong>Date:</strong> {{ summary.date }}</p>
+        <p><strong>Total Revenue:</strong> {{ summary.total_revenue }}</p>
+        <p><strong>Vehicles:</strong> {{ summary.vehicles }}</p>
+        <p><strong>Average Fee:</strong> {{ summary.average_fee }}</p>
+
+        <h6>By Vehicle Type</h6>
+        <ul>
+          {% for t, info in summary.by_type.items() %}
+            <li>{{ t }} — {{ info.count }} vehicles / revenue {{ info.revenue|round(2) }}</li>
+          {% else %}
+            <li>No data</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+{% endblock %}
